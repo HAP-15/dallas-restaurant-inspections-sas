@@ -52,3 +52,5 @@ Results:
 ## Tools
 
 SAS (PROC SQL, PROC GLM, PROC REG, PROC UNIVARIATE, PROC FREQ, PROC LOGISTIC, PROC SGPLOT)
+
+I used Claude (Anthropic) as a helper on parts of this project, including debugging and reviewing my code, giving feedback on the slides and report structure, and setting up this repo and README.
